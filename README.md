@@ -27,6 +27,4 @@ Let's build something meaningful.
 
 ## Contribution Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sreevatsa33&theme=tokyonight&hide_border=true" />
-</p>
+![GitHub Streak](https://streak-stats.demolab.com/?user=sreevatsa33&v=2)
