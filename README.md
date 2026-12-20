@@ -4,7 +4,7 @@ My previous GitHub account (@sreevatsarajesh) was restricted, so I've moved to a
 
 I'm a Mathematics & Computing undergraduate interested in **AI/ML, software engineering, cybersecurity, and research**.
 
-I enjoy building things that go beyond tutorials — from developer tools and AI-powered applications to experimental research projects.
+and I build things lol
 
 You can explore my work here:
 
