@@ -23,7 +23,7 @@ Let's build something meaningful.
 |---|---|---|
 | [Red Hat — VS Code Extension Tester](https://github.com/redhat-developer/vscode-extension-tester/pull/2831) | Added Quick Input title-bar button support, including Back-button handling and integration tests. | Open |
 | [necoz-oss — is-kit](https://github.com/necoz-oss/is-kit/pull/667) | Expanded tests for `safeJsonParse` guard invocation and decoded-value handling. | Merged |
-| [necoz-oss — is-kit](https://github.com/necoz-oss/is-kit/pull/678) | Fixed ESM and CommonJS TypeScript declaration resolution through conditional exports, with consumer compatibility tests. | Open |
+| [necoz-oss — is-kit](https://github.com/necoz-oss/is-kit/pull/678) | Fixed ESM and CommonJS TypeScript declaration resolution through conditional exports, with consumer compatibility tests. | Merged |
 ## Contribution Streak
 
 <p align="center">
