@@ -17,14 +17,13 @@ Always open to interesting projects, collaborations, and conversations.
 
 Let's build something meaningful.
 
+## Open Source Contributions
 
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sreevatsa33&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sreevatsa33&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
+| Project | Contribution | Status |
+|---|---|---|
+| [Red Hat — VS Code Extension Tester](https://github.com/redhat-developer/vscode-extension-tester/pull/2831) | Added Quick Input title-bar button support, including Back-button handling and integration tests. | Open |
+| [necoz-oss — is-kit](https://github.com/necoz-oss/is-kit/pull/667) | Expanded tests for `safeJsonParse` guard invocation and decoded-value handling. | Merged |
+| [necoz-oss — is-kit](https://github.com/necoz-oss/is-kit/pull/678) | Fixed ESM and CommonJS TypeScript declaration resolution through conditional exports, with consumer compatibility tests. | Open |
 ## Contribution Streak
 
 <p align="center">
