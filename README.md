@@ -19,11 +19,13 @@ Let's build something meaningful.
 
 ## Open Source Contributions
 
-| Project | Contribution | Status |
+| **Project** | **Contribution** | **Status** |
 |---|---|---|
 | [Red Hat — VS Code Extension Tester](https://github.com/redhat-developer/vscode-extension-tester/pull/2831) | Added Quick Input title-bar button support, including Back-button handling and integration tests. | Open |
-| [necoz-oss — is-kit](https://github.com/necoz-oss/is-kit/pull/667) | Expanded tests for `safeJsonParse` guard invocation and decoded-value handling. | Merged |
-| [necoz-oss — is-kit](https://github.com/necoz-oss/is-kit/pull/678) | Fixed ESM and CommonJS TypeScript declaration resolution through conditional exports, with consumer compatibility tests. | Merged |
+| **[Necoz OSS](https://github.com/necoz-oss)** | **[is-kit](https://github.com/necoz-oss/is-kit)** — Expanded tests for `safeJsonParse` guard invocation and decoded-value handling. | Merged |
+| | **[is-kit](https://github.com/necoz-oss/is-kit)** — Fixed ESM and CommonJS TypeScript declaration resolution through conditional exports, with consumer compatibility tests. | Merged |
+| | **[is-kit](https://github.com/necoz-oss/is-kit)** — Added regression tests for nested and mixed-realm plain objects across `struct` and discriminated-union fallback validation. | Merged |
+| | **[changelog-bot](https://github.com/necoz-oss/changelog-bot)** — Approved to contribute; work not yet merged. | Approved |
 ## Contribution Streak
 
 <p align="center">
