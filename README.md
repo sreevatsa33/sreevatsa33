@@ -15,20 +15,29 @@ If you knew my previous account, feel free to reconnect here!
 
 Always open to interesting projects, collaborations, and conversations.
 
-Let's build something meaningful.
+Let's builddd
+
+## Projects
+
+| **Project** | **Description** |
+|---|---|
+| [DevKit](https://github.com/sreevatsa33/devkit-rs) | A local-first Rust CLI for deterministic developer diagnostics, with optional AI-powered explanations and regression baselines. |
+| [Mismatch Guard](https://github.com/sreevatsa33/MISMATCH-GUARD) | Research prototype for semantic integrity monitoring and attestation in AI-native communication systems. |
+| [Agent-Forge](https://github.com/sreevatsa33/AgentForge) | AI agent project focused on building and orchestrating intelligent agents. |
 
 ## Open Source Contributions
 
 | **Project** | **Contribution** | **Status** |
 |---|---|---|
-| [Red Hat — VS Code Extension Tester](https://github.com/redhat-developer/vscode-extension-tester/pull/2831) | Added Quick Input title-bar button support, including Back-button handling and integration tests. | Open |
-| **[Necoz OSS](https://github.com/necoz-oss)** | **[is-kit](https://github.com/necoz-oss/is-kit)** — Expanded tests for `safeJsonParse` guard invocation and decoded-value handling. | Merged |
-| | **[is-kit](https://github.com/necoz-oss/is-kit)** — Fixed ESM and CommonJS TypeScript declaration resolution through conditional exports, with consumer compatibility tests. | Merged |
-| | **[is-kit](https://github.com/necoz-oss/is-kit)** — Added regression tests for nested and mixed-realm plain objects across `struct` and discriminated-union fallback validation. | Merged |
-| | **[changelog-bot](https://github.com/necoz-oss/changelog-bot)** — Approved to contribute; work not yet merged. | Approved |
+| [NVIDIA — NodeWright](https://github.com/NVIDIA/nodewright/pull/1185) | Documented Argo CD installation and NodeWright health assessment; added Lua health-check tests and CI coverage. | Open |
+| [Red Hat — VS Code Extension Tester](https://github.com/redhat-developer/vscode-extension-tester/pull/2831) | Added Quick Input title-bar button support, including Back-button handling, button/checkbox locators, and integration tests. | Open |
+| **[Necoz OSS](https://github.com/necoz-oss)** | **[changelog-bot](https://github.com/necoz-oss/changelog-bot/pull/525)** — Hardened WHY rationale extraction against malformed Markdown while preserving valid inline formatting and trust scoring. | Open |
+| | **[is-kit](https://github.com/necoz-oss/is-kit/pull/680)** — Added regression tests for nested and mixed-realm plain objects across `struct` and discriminated-union fallback validation. | Merged |
+| | **[is-kit](https://github.com/necoz-oss/is-kit/pull/678)** — Fixed ESM and CommonJS TypeScript declaration resolution through conditional exports, with consumer compatibility tests. | Merged |
+| | **[is-kit](https://github.com/necoz-oss/is-kit/pull/667)** — Added tests for `safeJsonParse` guard invocation, decoded-value handling, and validation failures. | Merged |
+
 ## Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=sreevatsa33&theme=dark&hide_border=true&v=2" alt="GitHub Streak"/>
 </p>
-
