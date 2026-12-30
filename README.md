@@ -29,7 +29,7 @@ Let's builddd
 
 | **Project** | **Contribution** | **Status** |
 |---|---|---|
-| [NVIDIA — NodeWright](https://github.com/NVIDIA/nodewright/pull/1185) | Documented Argo CD installation and NodeWright health assessment; added Lua health-check tests and CI coverage. | Open |
+| [NVIDIA — NodeWright](https://github.com/NVIDIA/nodewright/pull/1185) | Documented Argo CD installation and NodeWright health assessment; added Lua health-check tests and CI coverage. | Merged |
 | [Red Hat — VS Code Extension Tester](https://github.com/redhat-developer/vscode-extension-tester/pull/2831) | Added Quick Input title-bar button support, including Back-button handling, button/checkbox locators, and integration tests. | Open |
 | **[Necoz OSS](https://github.com/necoz-oss)** | **[changelog-bot](https://github.com/necoz-oss/changelog-bot/pull/525)** — Hardened WHY rationale extraction against malformed Markdown while preserving valid inline formatting and trust scoring. | Merged |
 | | **[is-kit](https://github.com/necoz-oss/is-kit/pull/680)** — Added regression tests for nested and mixed-realm plain objects across `struct` and discriminated-union fallback validation. | Merged |
