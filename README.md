@@ -29,6 +29,7 @@ Let's builddd
 
 | **Project** | **Contribution** | **Status** |
 |---|---|---|
+| **[Anthropic](https://github.com/anthropics)** | **[claude-agent-sdk-typescript — Issue #559](https://github.com/anthropics/claude-agent-sdk-typescript/issues/559)** — Investigating missing public TypeScript message types for `command_lifecycle` and session-title events emitted by `query()`. | Open |
 | **[NVIDIA — NodeWright](https://github.com/NVIDIA/nodewright)** | **[PR #1241](https://github.com/NVIDIA/nodewright/pull/1241)** — Documented four missing operator status conditions, their reasons, clearing behaviour, and deletion recovery guidance. | Merged |
 | | **[PR #1185](https://github.com/NVIDIA/nodewright/pull/1185)** — Documented Argo CD installation and NodeWright health assessment; added Lua health-check tests and CI coverage. | Merged |
 | **[Red Hat](https://github.com/redhat-developer)** | **[vscode-extension-tester — PR #2831](https://github.com/redhat-developer/vscode-extension-tester/pull/2831)** — Added Quick Input title-bar button support, including Back-button handling, locators, and integration tests. | Open |
