@@ -29,12 +29,13 @@ Let's builddd
 
 | **Project** | **Contribution** | **Status** |
 |---|---|---|
-| [NVIDIA — NodeWright](https://github.com/NVIDIA/nodewright/pull/1185) | Documented Argo CD installation and NodeWright health assessment; added Lua health-check tests and CI coverage. | Merged |
+| **[NVIDIA — NodeWright](https://github.com/NVIDIA/nodewright)** | **[PR #1241](https://github.com/NVIDIA/nodewright/pull/1241)** — Documented four missing operator status conditions, their reasons, clearing behaviour, and deletion recovery guidance. <br> **[PR #1185](https://github.com/NVIDIA/nodewright/pull/1185)** — Documented Argo CD installation and NodeWright health assessment; added Lua health-check tests and CI coverage. | Merged |
 | [Red Hat — VS Code Extension Tester](https://github.com/redhat-developer/vscode-extension-tester/pull/2831) | Added Quick Input title-bar button support, including Back-button handling, button/checkbox locators, and integration tests. | Open |
-| **[Necoz OSS](https://github.com/necoz-oss)** | **[changelog-bot](https://github.com/necoz-oss/changelog-bot/pull/525)** — Hardened WHY rationale extraction against malformed Markdown while preserving valid inline formatting and trust scoring. | Merged |
-| | **[is-kit](https://github.com/necoz-oss/is-kit/pull/680)** — Added regression tests for nested and mixed-realm plain objects across `struct` and discriminated-union fallback validation. | Merged |
-| | **[is-kit](https://github.com/necoz-oss/is-kit/pull/678)** — Fixed ESM and CommonJS TypeScript declaration resolution through conditional exports, with consumer compatibility tests. | Merged |
-| | **[is-kit](https://github.com/necoz-oss/is-kit/pull/667)** — Added tests for `safeJsonParse` guard invocation, decoded-value handling, and validation failures. | Merged |
+| **[Necoz OSS](https://github.com/necoz-oss)** | **[changelog-bot #526](https://github.com/necoz-oss/changelog-bot/issues/526)** — Working on preserving valid combined and nested Markdown emphasis in extracted WHY rationale notes. | In Progress |
+| | **[changelog-bot #525](https://github.com/necoz-oss/changelog-bot/pull/525)** — Hardened WHY rationale extraction against malformed Markdown while preserving valid inline formatting and trust scoring. | Merged |
+| | **[is-kit #680](https://github.com/necoz-oss/is-kit/pull/680)** — Added regression tests for nested and mixed-realm plain objects across `struct` and discriminated-union fallback validation. | Merged |
+| | **[is-kit #678](https://github.com/necoz-oss/is-kit/pull/678)** — Fixed ESM and CommonJS TypeScript declaration resolution through conditional exports, with consumer compatibility tests. | Merged |
+| | **[is-kit #667](https://github.com/necoz-oss/is-kit/pull/667)** — Added tests for `safeJsonParse` guard invocation, decoded-value handling, and validation failures. | Merged |
 
 ## Contribution Streak
 
